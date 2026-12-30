@@ -1,126 +1,132 @@
-# Ubee Digital
+ <div align="center">
 
+<img src="./assets/ubee-github-banner.png" alt="Ubee Digital — E-commerce Technology & Development Studio" width="100%">
+
+# Ubee Digital
 ### E-commerce Technology & Development Studio
 
-**Transformamos ideias em experiências digitais e soluções tecnológicas para o comércio eletrônico.**
+**Desenvolvendo experiências digitais melhores.**
 
-A Ubee Digital é um estúdio de desenvolvimento especializado em tecnologia para e-commerce, criação de experiências digitais, integrações e desenvolvimento de soluções personalizadas.
+Desenvolvimento de e-commerce, software, integrações e soluções digitais personalizadas.
 
-Trabalhamos unindo tecnologia, estratégia e desenvolvimento para construir projetos digitais eficientes, escaláveis e preparados para crescer.
+[Website](https://ubee.com.br) · [Instagram](https://instagram.com/ubeedigital)
 
-🌐 **Website:** https://ubee.com.br
-
-📸 **Instagram:** https://instagram.com/ubeedigital
+</div>
 
 ---
 
-## 🇧🇷 O que fazemos
+## 🇧🇷 Sobre a Ubee Digital
 
-### E-commerce Development
-- Desenvolvimento e personalização de lojas virtuais.
-- Implementação e customização de temas.
-- Desenvolvimento de funcionalidades exclusivas.
-- Otimização de performance e experiência do usuário.
-- SEO técnico para e-commerce.
+A **Ubee Digital** é um estúdio de desenvolvimento especializado em tecnologia para e-commerce.
 
-### Software Development
-- Desenvolvimento de aplicações web.
-- Sistemas personalizados.
-- Desenvolvimento de APIs REST.
-- Integrações entre plataformas e sistemas.
-- Automações e soluções inteligentes.
+Unimos experiência técnica, estratégia e inovação para desenvolver lojas virtuais, aplicações web, integrações e soluções personalizadas que ajudam negócios a crescer no ambiente digital.
 
-### E-commerce Integrations
-- Integrações com plataformas de e-commerce.
-- Desenvolvimento de conexões via APIs.
-- Webhooks e processamento de dados.
-- Automação de processos comerciais.
-- Soluções para melhorar a operação de lojas virtuais.
+Atuamos desde a implementação e personalização de plataformas de e-commerce até o desenvolvimento de sistemas, APIs, automações e otimizações de performance.
 
-## 🛠️ Tecnologias
+Somos parceiros do ecossistema **Tray e Nuvemshop**, com foco em qualidade técnica, eficiência e experiências digitais de alto nível.
 
-**Backend**
-- PHP
-- Laravel
-- MySQL
-- REST APIs
+### O que fazemos
 
-**Frontend**
-- HTML5
-- CSS3
-- JavaScript
-- jQuery
-- Bootstrap
+- **Desenvolvimento de e-commerce:** criação, implantação, personalização e evolução de lojas virtuais.
+- **Desenvolvimento de software:** aplicações web, sistemas personalizados e soluções sob medida.
+- **Integrações e APIs:** conexão entre plataformas, sistemas e serviços.
+- **Temas e experiências digitais:** desenvolvimento de interfaces e temas personalizados para e-commerce.
+- **Performance e SEO:** otimização técnica, velocidade, experiência do usuário e visibilidade orgânica.
+- **Automação:** soluções inteligentes para otimizar processos e operações digitais.
+- **Suporte e evolução:** manutenção, melhorias e acompanhamento técnico.
 
-**Development & Quality**
-- Git
-- GitHub
-- Composer
-- PHPUnit
-- Software Testing
-- Performance Optimization
-- Technical SEO
+## 🛠️ Competências técnicas
 
-## 🛒 E-commerce Ecosystem
+### Backend
 
-Atuamos no desenvolvimento de soluções para ecossistemas de comércio eletrônico, incluindo:
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-- Tray
-- Nuvemshop
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Performance, qualidade e otimização
+
+![Web Performance](https://img.shields.io/badge/Web_Performance-0066FF?style=for-the-badge)
+![Technical SEO](https://img.shields.io/badge/Technical_SEO-0A8F55?style=for-the-badge)
+![Software Testing](https://img.shields.io/badge/Software_Testing-6C5CE7?style=for-the-badge)
+
+### Ferramentas e desenvolvimento
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-0052CC?style=for-the-badge)
+
+## 🛒 Plataformas de e-commerce
+
+<div align="center">
+
+<a href="https://tray.com.br/">
+<img src="https://img.shields.io/badge/Tray-Ecommerce-007BFF?style=for-the-badge" alt="Tray">
+</a>
+<a href="https://www.nuvemshop.com.br/">
+<img src="https://img.shields.io/badge/Nuvemshop-Ecommerce-172B85?style=for-the-badge" alt="Nuvemshop">
+</a>
+
+</div>
+
+Desenvolvimento, implantação, personalização e evolução de projetos nas principais plataformas de comércio eletrônico.
+
+## 🚀 Nossa proposta
+
+Acreditamos que tecnologia precisa resolver problemas reais e gerar resultados.
+
+Por isso, trabalhamos com foco em:
+
+- Qualidade e organização de código.
+- Soluções escaláveis e sustentáveis.
+- Experiência do usuário.
+- Performance e eficiência.
+- Integrações confiáveis.
+- Evolução contínua dos projetos.
 
 ---
 
 ## 🇺🇸 About Ubee Digital
 
-### E-commerce Technology & Development Studio
+**Ubee Digital** is a development studio specializing in e-commerce technology.
 
-Ubee Digital is a technology and development studio focused on e-commerce solutions, custom software, digital experiences and platform integrations.
+We combine technical expertise, strategy and innovation to build online stores, web applications, integrations and custom digital solutions that help businesses grow.
 
-We combine technology, development and strategic thinking to build efficient, scalable and high-performance digital solutions.
+From e-commerce implementation and customization to software development, APIs, automation and performance optimization, our goal is to deliver reliable, scalable and high-quality digital experiences.
 
-### What We Do
+We work with the **Tray and Nuvemshop** ecosystems, focusing on technical excellence and business results.
 
-**E-commerce Development**
-- Online store development and customization.
-- Custom e-commerce themes.
-- Exclusive features and functionalities.
-- Performance and user experience optimization.
-- Technical SEO.
+### What we do
 
-**Software Development**
-- Custom web applications.
-- PHP and Laravel development.
-- REST API development.
-- System integrations.
-- Business process automation.
+- E-commerce development and customization.
+- Custom software and web applications.
+- API development and system integrations.
+- E-commerce themes and digital experiences.
+- Web performance and technical SEO.
+- Process automation.
+- Technical support and continuous improvement.
 
-**E-commerce Integrations**
-- E-commerce platform integrations.
-- API-based solutions.
-- Webhooks and data processing.
-- Intelligent business automation.
+### Our technology stack
 
-### Technology Stack
-
-PHP · Laravel · MySQL · JavaScript · jQuery · HTML5 · CSS3 · REST APIs · Git
-
-### E-commerce Platforms
-
-Tray · Nuvemshop
+PHP · Laravel · MySQL · HTML5 · CSS3 · JavaScript · jQuery · React.js · REST APIs · Git · Software Testing · Web Performance · Technical SEO.
 
 ---
 
-## Let's Build Something Great
+<div align="center">
 
-We believe technology should solve real problems, simplify processes and create better digital experiences.
+## Let's build something great.
 
-**Have a project or business challenge? Let's talk.**
+**Technology, strategy and development for better digital experiences.**
 
-🌐 https://ubee.com.br
+🌐 [ubee.com.br](https://ubee.com.br)
 
-📩 Get in touch through our website.
+📸 [@ubeedigital](https://instagram.com/ubeedigital)
 
----
-
-**Ubee Digital**  
-*Technology. Development. E-commerce.*
+</div>
